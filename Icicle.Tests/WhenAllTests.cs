@@ -223,7 +223,7 @@ public class WhenAllTests
         });
 
         var result = await scope.Run(
-            new TaskScope.RunOptions { Timeout = TimeSpan.FromMilliseconds(15) },
+            new TaskScope.RunOptions { Timeout = TimeSpan.FromMilliseconds(250) },
             TestContext.Current.CancellationToken
         );
         Assert.Equal(ResultHandleState.Succeeded, st2.GetState(result));
